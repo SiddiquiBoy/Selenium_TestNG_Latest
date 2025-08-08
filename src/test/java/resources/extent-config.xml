@@ -1,0 +1,22 @@
+<extentreports>
+    <configuration>
+        <!-- Report Title -->
+        <documentTitle>Automation Test Report</documentTitle>
+
+        <!-- Report Name -->
+        <reportName>Regression Test Results</reportName>
+
+        <!-- Theme: STANDARD or DARK -->
+        <theme>DARK</theme>
+
+        <!-- Timestamp format -->
+        <timeStampFormat>MMM dd, yyyy HH:mm:ss</timeStampFormat>
+
+        <!-- Encoding -->
+        <encoding>UTF-8</encoding>
+
+        <!-- Custom CSS or JS (optional) -->
+        <!-- <css>.badge-primary { background-color: #d9534f; }</css> -->
+        <!-- <js>document.title = 'Custom Title';</js> -->
+    </configuration>
+</extentreports>
